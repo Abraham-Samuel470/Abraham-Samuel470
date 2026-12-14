@@ -28,7 +28,7 @@ I'm the bridge between the devices we ship and the clients who rely on them, mos
 
 ## 🚀 About Me
 
-- 🎓 B.Tech graduate who loves building things with **Python, Verilog, Arduino & ESP32**
+- 🎓 B.Tech graduate with 9.25 CGPA, who loves building things with **Python, Verilog, Arduino & ESP32**
 - 🏆 **Best Research Paper Award 2026** (Springer, Scopus indexed)
 - 🧠 Interested in **AI, Embedded Systems, VLSI and Smart Devices**
 - 🔬 Wrote research on **real-world electronics + AI integration**
