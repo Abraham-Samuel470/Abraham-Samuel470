@@ -111,4 +111,4 @@ I'm the bridge between the devices we ship and the clients who rely on them, mos
 - 📧 samuak2004@gmail.com
 - 🌐 [Portfolio Website](https://abrahamsamuel470.netlify.app/)
 
-<p align="center"><i>"Every device has a story. I find out what it's trying to tell me."</i> 🔧</p>
+
