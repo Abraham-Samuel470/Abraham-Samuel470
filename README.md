@@ -28,7 +28,7 @@ I'm the bridge between the devices we ship and the clients who rely on them, mos
 
 ## 🚀 About Me
 
-- 🎓 B.Tech graduate with 9.25 CGPA, who loves building things with **Python, Arduino & ESP32**
+- 🎓 B.Tech graduate with **9.25 CGPA**, who loves building things with **Python, Arduino & ESP32**
 - 🚀 **ISRO GAT Interview Selected** 
 - 🏆 **Best Research Paper Award 2026** (Springer, Scopus indexed)
 - 🧠 Interested in **AI, Embedded Systems, VLSI and Smart Devices**
