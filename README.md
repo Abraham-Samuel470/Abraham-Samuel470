@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hi, I'm Samuel <sub>(call me Sam)</sub></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Jr.+Tech+Support+Executive+%40+Oizom;Hardware+Debugging+%7C+Root+Cause+Analysis;AI+%2B+Embedded+%2B+VLSI+Enthusiast;Python+%7C+Verilog+%7C+ESP32+%7C+Arduino" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=Jr.+Tech+Support+Executive+%40+Oizom;Hardware+Debugging+%7C+Root+Cause+Analysis" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 **Jr. Tech Support Executive, Hardware Department @ [Oizom](https://oizom.com)**
 
-I'm the bridge between the devices we ship and the clients who rely on them, mostly across the **Middle East** (UAE, Saudi Arabia, Qatar, Egypt), plus **Europe** (Italy, Spain, Germany, Norway) and **North & South America**.
+I'm the bridge between the devices we ship and the clients who rely on them, mostly across the **Middle East** (UAE, Saudi Arabia, Qatar, Egypt), plus **Europe** (Italy, Spain, Germany,) and **North & South America**.
 
 - 🔧 **Hardware debugging:** diagnosing device issues reported by clients and taking them from symptom to **root cause to fix**
 - 🌍 **Global client support:** resolving device and hardware problems for customers across multiple regions and time zones
