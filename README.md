@@ -22,7 +22,7 @@ I'm the bridge between the devices we ship and the clients who rely on them, mos
 - 🌍 **Global client support:** resolving device and hardware problems for customers across multiple regions and time zones
 - 📍 **On-site troubleshooting:** hands-on field experience resolving issues where the device actually lives
 - ✅ **Production data verification:** checking every sensor's data on each device **before it is packed and dispatched**, so only validated units reach the client
-- 🔜 **What's next:** growing into **PCB design** and **firmware development** tasks
+
 
 ---
 
